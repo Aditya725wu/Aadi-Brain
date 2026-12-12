@@ -175,7 +175,7 @@
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
     "claude": "auto",
-    "codex": "auto-review",
+    "codex": "yolo",
     "grok": "auto"
   },
   "pendingProviderSessionInvalidations": {},

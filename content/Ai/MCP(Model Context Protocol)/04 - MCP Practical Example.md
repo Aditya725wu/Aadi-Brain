@@ -1,4 +1,4 @@
-﻿---
+---
 title: MCP Practical Example
 aliases:
   - MCP Example
@@ -10,7 +10,7 @@ tags:
 
 ## Question
 
-> “Find recent papers about RAG and summarize them.”
+> â€œFind recent papers about RAG and summarize them.â€
 
 ## Without MCP
 
@@ -49,4 +49,6 @@ flowchart LR
 ## Navigation
 
 **Previous:** [[03 - MCP Communication Flow]]  
-**Back to start:** [[01 - Model Context Protocol]]
+**Next:**[[05 - Mcp Server Capabilties]]]  `n**Back to start:** [[01 - Model Context Protocol]]
+
+
